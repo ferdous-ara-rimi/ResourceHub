@@ -16,7 +16,7 @@ Covers hardware fundamentals, synthesizable Verilog RTL, self-checking verificat
 
 
 
-## Domain 2: Analog Layout Design
+## Domain 2: Analog IC Layout Design
 
 | Stage | Topic | Focus Areas |
 |-------|-------|-------------|
