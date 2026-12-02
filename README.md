@@ -1,6 +1,6 @@
 # ResourceHub
 
-A shared repository organizing structured learning roadmaps across three technical domains.
+A repository organizing structured learning roadmaps across three technical domains.
 
 ## Domains
 
